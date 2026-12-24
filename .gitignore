@@ -1,0 +1,45 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+
+# Base de datos local, copias y secretos
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.*
+!.env.example
+secretos/
+*.p8
+*.pem
+*.key
+*.age
+
+# Fixtures privadas (nunca subir capturas reales sin anonimizar)
+fixtures/private/
+*.real.json
+*.real.csv
+*.real.pdf
+
+# Node / Web
+node_modules/
+dist/
+.vite/
+
+# Apple / Xcode / Swift
+apple/.build/
+apple/**/DerivedData/
+apple/**/*.xcuserdata/
+*.xcarchive
+*.ipa
+
+# Herramientas locales y SO
+.DS_Store
+.direnv/
+result
+result-*
